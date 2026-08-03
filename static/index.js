@@ -157,7 +157,7 @@ const { jsPDF } = window.jspdf;
 
 // Function to call Google Gemini API
 async function fetchRecommendations(prediction, probability) {
-  const apiKey = "AIzaSyDD8QW1BggDVVMLteDygHCHrD6Ff9Dy0e8"; // ⚠️ NOT SECURE (for testing only)
+  const apiKey = "YOUR_GEMINI_API_KEY"; 
   const apiUrl = `https://generativelanguage.googleapis.com/v1/models/gemini-2.0-flash:generateContent?key=${apiKey}`;
 
   const requestBody = {
