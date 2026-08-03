@@ -105,6 +105,26 @@ python app.py
 
 ---
 
+## Gemini API Setup
+
+This project uses the Google Gemini API to generate AI-powered lifestyle recommendations in the PDF report.
+
+Before running the project:
+
+1. Get a Gemini API key from Google AI Studio.
+2. Open `static/index.js`.
+3. Replace:
+
+```javascript
+const apiKey = "YOUR_GEMINI_API_KEY";
+```
+
+Replace "YOUR_GEMINI_API_KEY" with your own Gemini API key.
+
+Without a valid API key, the heart disease prediction works, but AI-generated PDF recommendations will not be available.
+
+---
+
 # 👩‍💻 Developed By
 
 **Ankita Bhaskar**
