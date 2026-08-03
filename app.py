@@ -108,7 +108,7 @@ def newsletter_subscribe():
 def send_confirmation_email(email):
     """Sends a confirmation email to the user."""
     with app.app_context():  # Needed to access Flask app context
-        subject = "Welcome to CardioSense.AI!"
+        subject = "Welcome to AI Heart Disease Predictor!"
         html_message = render_template('confirmation_email.html', email=email)  # Pass email to template
         text_message = "Thank you for subscribing to our newsletter!" 
         # Plain text fallback
@@ -123,12 +123,12 @@ def send_weekly_newsletter(emails):
                       recipients=emails,
                       sender=app.config['MAIL_DEFAULT_SENDER'],
                       body="""
-                      Here's your weekly update on heart health and our AI technology:
+                      Here's your weekly update on your heart health:
 
                       [Content of the newsletter goes here]
 
                       Stay healthy!
-                      The [Your Company Name] Team
+                      Developed by Ankita Bhaskar
                       """)
         mail.send(msg)
 
