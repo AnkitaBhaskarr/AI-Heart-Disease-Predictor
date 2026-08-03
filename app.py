@@ -125,15 +125,15 @@ def send_weekly_newsletter(emails):
                       body="""
                       Here's your weekly update on your heart health:
 
-                      [Content of the newsletter goes here]
+                      • Maintain a healthy diet
+                      • Exercise regularly
+                      • Monitor your blood pressure
+                      • Get regular health checkups
 
                       Stay healthy!
                       Developed by Ankita Bhaskar
                       """)
-        mail.send(msg)
-
-# Example Usage (You'll need to schedule this - see below)
-# send_weekly_newsletter(['user1@example.com', 'user2@example.com'])          
+        mail.send(msg)        
 
 if __name__ == '__main__':
     app.run(debug=False, host="0.0.0.0", port=int(os.environ.get("PORT", 5000)))
